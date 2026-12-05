@@ -13,6 +13,7 @@ The big SkyBlock mods are all here and already configured. On top of that comes 
 - **[SkyblockAddons](https://modrinth.com/mod/skyblockaddons-unofficial)** — the classic SBA HUDs and trackers, in a maintained and optimised fork.
 - **[Apec](https://modrinth.com/mod/apec)** — replaces the vanilla HUD with SkyBlock health and mana bars and moves the scoreboard into a cleaner layout.
 - **[SkyBlock Profile Viewer](https://modrinth.com/mod/skyblock-profile-viewer)** — a modern `/pv` for your own and other players' profiles, with themes.
+- **[Enhanced SkyRecipes](https://modrinth.com/mod/enhanced-skyrecipes)** — 8,000+ SkyBlock items with crafting and forge recipes, mob drops, NPC shops, essence upgrades, reforges and garden mutations. Press `R` or `U` over any item.
 - **[Catharsis](https://modrinth.com/mod/catharsis)** — lets resource packs retexture SkyBlock items, armor and ore veins.
 - **[Hypixel Mod API](https://modrinth.com/mod/hypixel-mod-api)** — the official Hypixel API the mods above use to know where you are.
 
@@ -27,7 +28,7 @@ The big SkyBlock mods are all here and already configured. On top of that comes 
 
 ## Quality of life
 
-- **[Roughly Enough Items](https://modrinth.com/mod/rei)** — an item and recipe browser.
+- **[Roughly Enough Items](https://modrinth.com/mod/rei)** and **[Reliable Recipe Viewer](https://modrinth.com/mod/rrv)** — item and recipe browsers.
 - **[ChattingEnthusiast](https://modrinth.com/mod/chattingenthusiast)** and **[More Chat History](https://modrinth.com/mod/morechathistory)** — copy, search and delete messages, compact chat, chat tabs on Hypixel, and a much longer history.
 - **[Chat Heads](https://modrinth.com/mod/chat-heads)** — shows the player's head next to their messages.
 - **[Scrollable Tooltips](https://modrinth.com/mod/sk1er-scrollable-tooltips)** — scroll through long SkyBlock item tooltips.
