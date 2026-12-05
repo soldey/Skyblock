@@ -66,21 +66,44 @@
       "Show Tick Time": true,
       "Split Location": "Both",
       "KuudraT5": {
-        "§2Supplies": 33.677,
-        "§bBuild": 16.837,
-        "§dEaten": 5.412,
-        "§cStun": 0.008,
-        "§4DPS": 3.562,
-        "§4Cleared": 29.048,
-        "Total": 104.729
+        "§2Supplies": 22.559,
+        "§bBuild": 13.21,
+        "§dEaten": 4.463,
+        "§cStun": 0.001,
+        "§4DPS": 2.485,
+        "§4Cleared": 6.747,
+        "Total": 53.075
       },
       "KuudraT4": {},
       "KuudraT3": {},
       "KuudraT2": {},
-      "KuudraT1": {},
-      "DungeonE": {},
-      "DungeonF1": {},
-      "DungeonF2": {},
+      "KuudraT1": {
+        "§2Supplies": 64.256,
+        "§bBuild": 48.576,
+        "§cStun": 103.709,
+        "§4Cleared": 15.611,
+        "Total": 232.152
+      },
+      "DungeonE": {
+        "§2Blood Open": 31.65,
+        "§bBlood Clear": 48.592,
+        "§dPortal Entry": 3.352,
+        "§1Total": 83.594
+      },
+      "DungeonF1": {
+        "§2Blood Open": 37.326,
+        "§bBlood Clear": 56.096,
+        "§dPortal Entry": 3.826,
+        "§1Total": 128.548
+      },
+      "DungeonF2": {
+        "§2Blood Open": 57.276,
+        "§bBlood Clear": 78.611,
+        "§dPortal Entry": 3.875,
+        "§cScarf\u0027s minions": 33.941,
+        "§4Cleared": 12.656,
+        "§1Total": 190.717
+      },
       "DungeonF3": {},
       "DungeonF4": {},
       "DungeonF5": {},
@@ -1043,7 +1066,7 @@
   },
   {
     "name": "Performance HUD",
-    "enabled": false,
+    "enabled": true,
     "settings": {
       "Name Color": "#3296DCFF",
       "Value Color": "#FFFFFFFF",

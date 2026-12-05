@@ -1,14 +1,12 @@
 # Skyblock PRO
 
-A ready-to-play modpack for **Hypixel SkyBlock** on **Minecraft 26.1.2 (Fabric)**.
+A ready-to-play modpack for **Hypixel SkyBlock** on **Minecraft 26.3 (Fabric)**.
 
 The big SkyBlock mods are all here and already configured. On top of that comes the FurSky Reborn texture pack and a full performance stack, so the game stays smooth.
 
 ## SkyBlock
 
-- **[SkyHanni](https://modrinth.com/mod/skyhanni)** — best known for the Garden: crop milestones with ETA, visitor shopping lists with prices, money per hour. Also covers Diana, Slayer, Fishing, Mining, Bingo and the Rift, plus a damage indicator and lots of chat cleanup.
 - **[Skyblocker](https://modrinth.com/mod/skyblocker-liap)** — Dungeons first: secret waypoints, a minimap and score, every puzzle solver, terminal helpers, Croesus profit and a nicer Party Finder. Also Kuudra waypoints, Crimson Isle and Foraging helpers, and item and armor customisation.
-- **[Firmament](https://modrinth.com/mod/firmament)** — an NEU-style item list of every SkyBlock item, with crafting and forge recipes, a storage overview, slot locking and a HUD editor.
 - **[Odin](https://modrinth.com/mod/odin)** — end-game Dungeons and Kuudra: puzzle solvers, key and Livid highlights, a custom Spirit Leap menu, terminal timers and a terminal simulator for Floor 7.
 - **[IQ Addons](https://modrinth.com/mod/iq-addons)** — made for Kuudra: pearl, supply and pile waypoints, etherwarp routes, crate priority and supply timers.
 - **[NoFrills](https://modrinth.com/mod/nofrills)** — lightweight quality of life: slot binding, price and info tooltips, wardrobe and loadout keybinds, chat waypoints, item protection and a skill tracker.
@@ -42,7 +40,7 @@ The big SkyBlock mods are all here and already configured. On top of that comes 
 
 ## Libraries
 
-[Fabric API](https://modrinth.com/mod/fabric-api), [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin), [Architectury API](https://modrinth.com/mod/architectury-api), [Cloth Config](https://modrinth.com/mod/cloth-config), [YetAnotherConfigLib](https://modrinth.com/mod/yacl), [owo-lib](https://modrinth.com/mod/owo-lib), [Text Placeholder API](https://modrinth.com/mod/placeholder-api).
+[Fabric API](https://modrinth.com/mod/fabric-api), [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin), [Architectury API](https://modrinth.com/mod/architectury-api), [Cloth Config](https://modrinth.com/mod/cloth-config), [YetAnotherConfigLib](https://modrinth.com/mod/yacl), [Text Placeholder API](https://modrinth.com/mod/placeholder-api).
 
 ## Good to know
 

@@ -643,6 +643,225 @@
         },
         "minecraft:enchantment_glint_override": true
       }
+    },
+    {
+      "id": "minecraft:paper",
+      "components": {
+        "minecraft:item_model": "hypixel_skyblock:item/island_relevant/mining_3/forge/omelettes/blue_cheese_goblin_omelette",
+        "minecraft:custom_name": {
+          "text": "Blue Cheese Goblin Omelette",
+          "color": "blue",
+          "bold": false,
+          "italic": false,
+          "underlined": false,
+          "strikethrough": false,
+          "obfuscated": false
+        },
+        "minecraft:lore": [
+          {
+            "text": "Drill Part",
+            "color": "dark_gray",
+            "bold": false,
+            "italic": false,
+            "underlined": false,
+            "strikethrough": false,
+            "obfuscated": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Adds ",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "+1 Level ",
+                "color": "green",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "to all of your",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "unlocked ",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "Heart of the Mountain ",
+                "color": "dark_purple",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "perks.",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "Put this item in the ",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "Upgrade Module",
+                "color": "gold",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "slot of a Drill at a ",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "Drill Mechanic",
+                "color": "dark_green",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "!",
+                "color": "gray",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "May cause illness",
+            "color": "gray",
+            "bold": false,
+            "italic": true,
+            "underlined": false,
+            "strikethrough": false,
+            "obfuscated": false
+          },
+          {
+            "text": "",
+            "extra": [
+              {
+                "text": "❣ ",
+                "color": "dark_red",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "Requires ",
+                "color": "red",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": "Heart of the Mountain Tier 5",
+                "color": "dark_purple",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              },
+              {
+                "text": ".",
+                "color": "red",
+                "bold": false,
+                "italic": false,
+                "underlined": false,
+                "strikethrough": false,
+                "obfuscated": false
+              }
+            ]
+          },
+          {
+            "text": "RARE",
+            "color": "blue",
+            "bold": true,
+            "italic": false,
+            "underlined": false,
+            "strikethrough": false,
+            "obfuscated": false
+          }
+        ],
+        "minecraft:custom_data": {
+          "HideFlags": 254,
+          "id": "GOBLIN_OMELETTE_BLUE_CHEESE"
+        },
+        "minecraft:tooltip_display": {
+          "hidden_components": [
+            "minecraft:attribute_modifiers",
+            "minecraft:unbreakable",
+            "minecraft:can_break",
+            "minecraft:can_place_on",
+            "minecraft:stored_enchantments",
+            "minecraft:dyed_color",
+            "minecraft:trim"
+          ]
+        }
+      }
     }
   ]
 }

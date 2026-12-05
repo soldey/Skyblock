@@ -393,7 +393,7 @@
       "TROPHY_FISH_CHANCE": 25,
       "FISHING_SPEED": 60,
       "STRENGTH": 225,
-      "SEA_CREATURE_CHANCE": 14,
+      "SEA_CREATURE_CHANCE": 20,
       "DAMAGE": 225
     },
     "TANK_MINER_LEGGINGS": {
@@ -518,13 +518,13 @@
       "TROPHY_FISH_CHANCE": 15,
       "FISHING_SPEED": 40,
       "STRENGTH": 175,
-      "SEA_CREATURE_CHANCE": 6,
+      "SEA_CREATURE_CHANCE": 10,
       "DAMAGE": 175
     },
     "LEGEND_ROD": {
       "FISHING_SPEED": 65,
       "STRENGTH": 125,
-      "SEA_CREATURE_CHANCE": 6,
+      "SEA_CREATURE_CHANCE": 12,
       "DAMAGE": 125
     },
     "ASTRAEA": {
@@ -589,7 +589,6 @@
     },
     "SORROW_LEGGINGS": {
       "MINING_FORTUNE": 20,
-      "MAGIC_FIND": 5,
       "MINING_SPEED": 50,
       "TRUE_DEFENSE": 70
     },
@@ -864,7 +863,6 @@
     },
     "SORROW_BOOTS": {
       "MINING_FORTUNE": 20,
-      "MAGIC_FIND": 5,
       "MINING_SPEED": 50,
       "TRUE_DEFENSE": 40
     },
@@ -1140,6 +1138,9 @@
       "DEFENSE": 8,
       "HEALTH": 8
     },
+    "GHOST_BOOTS": {
+      "FEAR": 1
+    },
     "WARDEN_HELMET": {
       "DEFENSE": 100,
       "HEALTH": 300
@@ -1177,7 +1178,7 @@
     "FISHING_ROD": {
       "FISHING_SPEED": 5,
       "STRENGTH": 15,
-      "SEA_CREATURE_CHANCE": 1,
+      "SEA_CREATURE_CHANCE": 2,
       "DAMAGE": 15
     },
     "SUPERIOR_DRAGON_HELMET": {
@@ -1336,9 +1337,6 @@
       "INTELLIGENCE": 20,
       "DEFENSE": 240,
       "HEALTH": 260
-    },
-    "ANGUISH_ARTIFACT": {
-      "MAGIC_FIND": 3
     },
     "BIOHAZARD_HELMET": {
       "DEFENSE": 10,
@@ -1643,7 +1641,6 @@
       "HEALTH": 160
     },
     "DAVIDS_CLOAK": {
-      "MAGIC_FIND": 2,
       "HEALTH": 50
     },
     "ICE_ROD": {
@@ -1789,6 +1786,7 @@
       "HEALTH": 70
     },
     "NOVA_SWORD": {
+      "ATTACK_SPEED": 99999999,
       "DAMAGE": 99999999,
       "SWING_RANGE": 99999999
     },
@@ -1858,7 +1856,6 @@
       "WALK_SPEED": 1,
       "CRITICAL_DAMAGE": 1,
       "STRENGTH": 1,
-      "MAGIC_FIND": 1,
       "HEALTH": 1,
       "SEA_CREATURE_CHANCE": 1
     },
@@ -1876,7 +1873,7 @@
       "TROPHY_FISH_CHANCE": 20,
       "FISHING_SPEED": 50,
       "STRENGTH": 200,
-      "SEA_CREATURE_CHANCE": 10,
+      "SEA_CREATURE_CHANCE": 15,
       "DAMAGE": 200
     },
     "FIERY_CRIMSON_LEGGINGS": {
@@ -1902,7 +1899,6 @@
     },
     "SORROW_CHESTPLATE": {
       "MINING_FORTUNE": 20,
-      "MAGIC_FIND": 5,
       "MINING_SPEED": 50,
       "TRUE_DEFENSE": 80
     },
@@ -2010,7 +2006,7 @@
       "DEFENSE": 230
     },
     "ANGUISH_RING": {
-      "MAGIC_FIND": 2,
+      "MAGIC_FIND": 1,
       "TRUE_DEFENSE": 1
     },
     "PERFECT_HELMET_4": {
@@ -2416,6 +2412,9 @@
       "CRITICAL_DAMAGE": 126,
       "HEALTH": 328
     },
+    "CLOVER_HELMET": {
+      "MAGIC_FIND": 5
+    },
     "SINSEEKER_SCYTHE": {
       "STRENGTH": 100,
       "DAMAGE": 100
@@ -2425,9 +2424,6 @@
       "VITALITY": 20,
       "STRENGTH": 151,
       "DAMAGE": 319
-    },
-    "ANGUISH_TALISMAN": {
-      "MAGIC_FIND": 1
     },
     "VELVET_TOP_HAT": {
       "DEFENSE": 10,
@@ -2611,7 +2607,6 @@
     },
     "SORROW_HELMET": {
       "MINING_FORTUNE": 20,
-      "MAGIC_FIND": 5,
       "MINING_SPEED": 50,
       "TRUE_DEFENSE": 50
     },
@@ -2750,7 +2745,6 @@
     "ANNIHILATION_CLOAK": {
       "CRITICAL_DAMAGE": 20,
       "STRENGTH": 20,
-      "MAGIC_FIND": 2,
       "HEALTH": 80,
       "FORAGING_WISDOM": 2
     },
@@ -3339,9 +3333,9 @@
       "HEALTH": 160
     },
     "POLISHED_TOPAZ_ROD": {
-      "FISHING_SPEED": 50,
+      "FISHING_SPEED": 40,
       "STRENGTH": 100,
-      "SEA_CREATURE_CHANCE": 2,
+      "SEA_CREATURE_CHANCE": 10,
       "DAMAGE": 100
     },
     "MITHRIL_COAT": {
@@ -3747,6 +3741,9 @@
     "THROWING_AXE": {
       "STRENGTH": 50,
       "DAMAGE": 120
+    },
+    "RIFT_NECKLACE_OUTSIDE": {
+      "TRUE_DEFENSE": 4
     },
     "WITHER_CHESTPLATE": {
       "INTELLIGENCE": 10,
@@ -4260,7 +4257,7 @@
     "ROD_OF_THE_SEA": {
       "FISHING_SPEED": 80,
       "STRENGTH": 150,
-      "SEA_CREATURE_CHANCE": 8,
+      "SEA_CREATURE_CHANCE": 15,
       "DAMAGE": 150
     },
     "RABBIT_HELMET": {
@@ -4921,9 +4918,6 @@
     "SHARP_SHARK_TOOTH_NECKLACE": {
       "STRENGTH": 8
     },
-    "PARTY_HAT_CRAB": {
-      "MAGIC_FIND": 1
-    },
     "SAPPHIRE_CLOAK": {
       "MINING_FORTUNE": 10,
       "MINING_SPEED": 30
@@ -5129,7 +5123,7 @@
     "CHALLENGE_ROD": {
       "FISHING_SPEED": 35,
       "STRENGTH": 75,
-      "SEA_CREATURE_CHANCE": 2,
+      "SEA_CREATURE_CHANCE": 4,
       "DAMAGE": 75
     },
     "HUNTER_TALISMAN": {
@@ -5511,7 +5505,7 @@
     "CHAMP_ROD": {
       "FISHING_SPEED": 50,
       "STRENGTH": 100,
-      "SEA_CREATURE_CHANCE": 4,
+      "SEA_CREATURE_CHANCE": 8,
       "DAMAGE": 100
     },
     "GOLD_BONZO_HEAD": {
@@ -5787,7 +5781,6 @@
     "DESTRUCTION_CLOAK": {
       "CRITICAL_DAMAGE": 15,
       "STRENGTH": 15,
-      "MAGIC_FIND": 1,
       "HEALTH": 60,
       "FORAGING_WISDOM": 1
     },
@@ -5808,9 +5801,6 @@
     },
     "ARMORSHRED_ARROW": {
       "DAMAGE": 5
-    },
-    "PARTY_HAT_SLOTH": {
-      "MAGIC_FIND": 1
     },
     "STARTER_LAVA_ROD": {
       "TROPHY_FISH_CHANCE": 5,
@@ -5960,9 +5950,6 @@
       "CRITICAL_DAMAGE": 15,
       "HEALTH": 400
     },
-    "PARTY_HAT_CRAB_ANIMATED": {
-      "MAGIC_FIND": 1
-    },
     "GREAT_SPOOK_ARTIFACT": {
       "FEAR": 6
     },
@@ -5977,6 +5964,10 @@
     },
     "PESTHUNTER_ARTIFACT": {
       "BONUS_PEST_CHANCE": 60
+    },
+    "POLTERGEIST_PITCHFORK": {
+      "STRENGTH": 120,
+      "DAMAGE": 170
     },
     "LAPIS_ARMOR_BOOTS": {
       "MINING_FORTUNE": 2,

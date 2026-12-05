@@ -1,6 +1,6 @@
 {
-  "initialZoom": 4,
-  "zoomInTime": 1.0,
+  "initialZoom": 2,
+  "zoomInTime": 0.5,
   "zoomOutTime": 0.5,
   "zoomInTransition": "ease_out_exp",
   "zoomOutTransition": "ease_out_exp",
@@ -12,7 +12,7 @@
   "scrollZoomSmoothness": 70,
   "zoomKeyBehaviour": "hold",
   "_keybindScrolling": false,
-  "relativeSensitivity": 100,
+  "relativeSensitivity": 0,
   "relativeViewBobbing": true,
   "cinematicCamera": 0,
   "spyglassBehaviour": "combine",
