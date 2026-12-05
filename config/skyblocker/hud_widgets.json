@@ -1,154 +1,5 @@
 {
   "configs": {
-    "dark_auction": {
-      "hud": {
-        "widgets": {
-          "hud_fishing": {
-            "config": {},
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "safari": {
-      "hud": {
-        "widgets": {}
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "farming_1": {
-      "hud": {
-        "widgets": {
-          "hud_fishing": {
-            "config": {},
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "dungeon_hub": {
-      "hud": {
-        "widgets": {
-          "hud_fishing": {
-            "config": {},
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "crimson_isle": {
-      "hud": {
-        "widgets": {
-          "hud_slayer": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "BOTTOM",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "BOTTOM",
-                "h": "LEFT"
-              },
-              "relative_x": 165,
-              "relative_y": -289
-            }
-          },
-          "hud_fishing": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "creature_counter": true,
-              "fishing_timer": true,
-              "only_barn": true
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 4,
-              "relative_y": 239
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
     "lotus_atoll": {
       "hud": {
         "widgets": {
@@ -176,20 +27,11 @@
         "widgets": {}
       }
     },
-    "garden": {
+    "mining_2": {
       "hud": {
         "widgets": {
           "hud_fishing": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "creature_counter": true,
-              "fishing_timer": true,
-              "only_barn": true
-            },
+            "config": {},
             "position": {
               "parent_anchor": {
                 "v": "TOP",
@@ -202,8 +44,20 @@
               "relative_x": 7,
               "relative_y": 90
             }
-          },
-          "sweep_details": {
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "combat_3": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -220,92 +74,31 @@
                 "v": "TOP",
                 "h": "LEFT"
               },
-              "relative_x": 5,
-              "relative_y": 5
+              "relative_x": 247,
+              "relative_y": 61
             }
           },
-          "hud_farming": {
+          "hud_end": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
               "draw_title": true,
               "rounded_corners": true,
               "background_opacity": 0.75,
-              "counter": true,
-              "coins": true,
-              "blocks": true,
-              "experience": true,
-              "angle": true,
-              "include_seeds_price": true,
-              "price_type": "both"
+              "zealot_kills": true,
+              "protector_location": true
             },
             "position": {
               "parent_anchor": {
-                "v": "TOP",
+                "v": "BOTTOM",
                 "h": "LEFT"
               },
               "this_anchor": {
-                "v": "TOP",
+                "v": "BOTTOM",
                 "h": "LEFT"
               },
-              "relative_x": 165,
-              "relative_y": 360
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "mineshaft": {
-      "hud": {
-        "widgets": {
-          "frozen_corpses": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "CENTER",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "CENTER",
-                "h": "LEFT"
-              },
-              "relative_x": -2,
-              "relative_y": 11
-            }
-          },
-          "commissions": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": -2,
-              "relative_y": 231
+              "relative_x": 9,
+              "relative_y": -139
             }
           },
           "hud_fishing": {
@@ -319,135 +112,6 @@
               "fishing_timer": true,
               "only_barn": true
             },
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {
-          "frozen_corpses": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "pet": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "powders": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "area": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "pickaxe_ability": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "players": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false,
-              "name_sorting": "default"
-            }
-          },
-          "stats": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "commissions": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "profile": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "crystals": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          }
-        }
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "winter": {
-      "hud": {
-        "widgets": {
-          "hud_fishing": {
-            "config": {},
             "position": {
               "parent_anchor": {
                 "v": "TOP",
@@ -528,24 +192,9 @@
         "widgets": {}
       }
     },
-    "rift": {
+    "dynamic": {
       "hud": {
         "widgets": {
-          "hud_slayer": {
-            "config": {},
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 5,
-              "relative_y": 5
-            }
-          },
           "hud_fishing": {
             "config": {},
             "position": {
@@ -687,16 +336,6 @@
               "hide_if_missing": false
             }
           },
-          "skills": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
           "players": {
             "config": {
               "scale": 1.0,
@@ -706,6 +345,16 @@
               "background_opacity": 0.75,
               "hide_if_missing": false,
               "name_sorting": "default"
+            }
+          },
+          "skills": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
             }
           },
           "starborn_temple": {
@@ -738,7 +387,7 @@
               "hide_if_missing": false
             }
           },
-          "profile": {
+          "salts": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -748,7 +397,7 @@
               "hide_if_missing": false
             }
           },
-          "salts": {
+          "profile": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -764,10 +413,10 @@
         "widgets": {}
       }
     },
-    "mining_3": {
+    "dark_auction": {
       "hud": {
         "widgets": {
-          "commissions": {
+          "hud_fishing": {
             "config": {},
             "position": {
               "parent_anchor": {
@@ -778,24 +427,116 @@
                 "v": "TOP",
                 "h": "LEFT"
               },
-              "relative_x": -2,
-              "relative_y": 232
+              "relative_x": 7,
+              "relative_y": 90
             }
-          },
-          "powders": {
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "dungeon_hub": {
+      "hud": {
+        "widgets": {
+          "hud_fishing": {
             "config": {},
             "position": {
-              "parent": "commissions",
               "parent_anchor": {
-                "v": "BOTTOM",
+                "v": "TOP",
                 "h": "LEFT"
               },
               "this_anchor": {
                 "v": "TOP",
                 "h": "LEFT"
               },
-              "relative_x": 0,
-              "relative_y": 2
+              "relative_x": 7,
+              "relative_y": 90
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "winter": {
+      "hud": {
+        "widgets": {
+          "hud_fishing": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 7,
+              "relative_y": 90
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "kuudra": {
+      "hud": {
+        "widgets": {
+          "hud_fishing": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 7,
+              "relative_y": 90
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "rift": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 5,
+              "relative_y": 5
             }
           },
           "hud_fishing": {
@@ -809,8 +550,8 @@
                 "v": "TOP",
                 "h": "LEFT"
               },
-              "relative_x": 6,
-              "relative_y": 436
+              "relative_x": 7,
+              "relative_y": 90
             }
           }
         }
@@ -822,7 +563,34 @@
         "widgets": {}
       }
     },
-    "combat_2": {
+    "farming_1": {
+      "hud": {
+        "widgets": {
+          "hud_fishing": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 7,
+              "relative_y": 90
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "mining_1": {
       "hud": {
         "widgets": {
           "hud_fishing": {
@@ -869,29 +637,6 @@
               "relative_y": 180
             }
           },
-          "powders": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            },
-            "position": {
-              "parent": "commissions",
-              "parent_anchor": {
-                "v": "BOTTOM",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 162,
-              "relative_y": -125
-            }
-          },
           "hud_fishing": {
             "config": {
               "scale": 1.0,
@@ -914,6 +659,29 @@
               },
               "relative_x": 2,
               "relative_y": 180
+            }
+          },
+          "powders": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            },
+            "position": {
+              "parent": "commissions",
+              "parent_anchor": {
+                "v": "BOTTOM",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 162,
+              "relative_y": -125
             }
           },
           "commissions": {
@@ -947,10 +715,37 @@
         "widgets": {}
       }
     },
-    "dungeon": {
+    "combat_2": {
       "hud": {
         "widgets": {
-          "dungeon_splits": {
+          "hud_fishing": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 7,
+              "relative_y": 90
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "crimson_isle": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -967,8 +762,32 @@
                 "v": "BOTTOM",
                 "h": "LEFT"
               },
-              "relative_x": 5,
-              "relative_y": -118
+              "relative_x": 165,
+              "relative_y": -289
+            }
+          },
+          "hud_fishing": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "creature_counter": true,
+              "fishing_timer": true,
+              "only_barn": true
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 4,
+              "relative_y": 239
             }
           }
         }
@@ -980,11 +799,270 @@
         "widgets": {}
       }
     },
-    "fishing_1": {
+    "hub": {
       "hud": {
         "widgets": {
+          "hud_slayer": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75
+            },
+            "position": {
+              "parent": "sweep_details",
+              "parent_anchor": {
+                "v": "BOTTOM",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 190,
+              "relative_y": -321
+            }
+          },
+          "sweep_details": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "CENTER",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "CENTER",
+                "h": "LEFT"
+              },
+              "relative_x": 21,
+              "relative_y": 11
+            }
+          },
           "hud_fishing": {
-            "config": {},
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "creature_counter": true,
+              "fishing_timer": true,
+              "only_barn": true
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 7,
+              "relative_y": 90
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {
+          "pet": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "skills": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "area": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "collection": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "daily_quests": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "players": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false,
+              "name_sorting": "default"
+            }
+          },
+          "bestiary": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "stats": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "fire_sales": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "event": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "election": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "profile": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          }
+        }
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "garden": {
+      "hud": {
+        "widgets": {
+          "hud_farming": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "counter": true,
+              "coins": true,
+              "blocks": true,
+              "experience": true,
+              "angle": true,
+              "include_seeds_price": true,
+              "price_type": "both"
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 165,
+              "relative_y": 360
+            }
+          },
+          "sweep_details": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 5,
+              "relative_y": 5
+            }
+          },
+          "hud_fishing": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "creature_counter": true,
+              "fishing_timer": true,
+              "only_barn": true
+            },
             "position": {
               "parent_anchor": {
                 "v": "TOP",
@@ -1150,22 +1228,28 @@
         "widgets": {}
       }
     },
-    "mining_1": {
+    "dungeon": {
       "hud": {
         "widgets": {
-          "hud_fishing": {
-            "config": {},
+          "dungeon_splits": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75
+            },
             "position": {
               "parent_anchor": {
-                "v": "TOP",
+                "v": "BOTTOM",
                 "h": "LEFT"
               },
               "this_anchor": {
-                "v": "TOP",
+                "v": "BOTTOM",
                 "h": "LEFT"
               },
-              "relative_x": 7,
-              "relative_y": 90
+              "relative_x": 5,
+              "relative_y": -118
             }
           }
         }
@@ -1177,19 +1261,43 @@
         "widgets": {}
       }
     },
-    "hub": {
+    "mining_3": {
       "hud": {
         "widgets": {
-          "hud_slayer": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75
-            },
+          "commissions": {
+            "config": {},
             "position": {
-              "parent": "sweep_details",
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": -2,
+              "relative_y": 232
+            }
+          },
+          "hud_fishing": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 6,
+              "relative_y": 436
+            }
+          },
+          "powders": {
+            "config": {},
+            "position": {
+              "parent": "commissions",
               "parent_anchor": {
                 "v": "BOTTOM",
                 "h": "LEFT"
@@ -1198,17 +1306,41 @@
                 "v": "TOP",
                 "h": "LEFT"
               },
-              "relative_x": 190,
-              "relative_y": -321
+              "relative_x": 0,
+              "relative_y": 2
             }
-          },
-          "sweep_details": {
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "safari": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "mineshaft": {
+      "hud": {
+        "widgets": {
+          "frozen_corpses": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
               "draw_title": true,
               "rounded_corners": true,
-              "background_opacity": 0.75
+              "background_opacity": 0.75,
+              "hide_if_missing": false
             },
             "position": {
               "parent_anchor": {
@@ -1219,7 +1351,7 @@
                 "v": "CENTER",
                 "h": "LEFT"
               },
-              "relative_x": 21,
+              "relative_x": -2,
               "relative_y": 11
             }
           },
@@ -1246,12 +1378,74 @@
               "relative_x": 7,
               "relative_y": 90
             }
+          },
+          "commissions": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": -2,
+              "relative_y": 231
+            }
           }
         }
       },
       "tab": {
         "widgets": {
+          "frozen_corpses": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
           "pet": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "area": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "powders": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.75,
+              "hide_if_missing": false
+            }
+          },
+          "pickaxe_ability": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -1272,46 +1466,6 @@
               "name_sorting": "default"
             }
           },
-          "area": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "collection": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "daily_quests": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "skills": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
           "stats": {
             "config": {
               "scale": 1.0,
@@ -1322,7 +1476,7 @@
               "hide_if_missing": false
             }
           },
-          "bestiary": {
+          "commissions": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -1332,27 +1486,7 @@
               "hide_if_missing": false
             }
           },
-          "fire_sales": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "event": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "hide_if_missing": false
-            }
-          },
-          "election": {
+          "crystals": {
             "config": {
               "scale": 1.0,
               "draw_border": true,
@@ -1378,141 +1512,7 @@
         "widgets": {}
       }
     },
-    "dynamic": {
-      "hud": {
-        "widgets": {
-          "hud_fishing": {
-            "config": {},
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "kuudra": {
-      "hud": {
-        "widgets": {
-          "hud_fishing": {
-            "config": {},
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "combat_3": {
-      "hud": {
-        "widgets": {
-          "hud_slayer": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 247,
-              "relative_y": 61
-            }
-          },
-          "hud_fishing": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "creature_counter": true,
-              "fishing_timer": true,
-              "only_barn": true
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "TOP",
-                "h": "LEFT"
-              },
-              "relative_x": 7,
-              "relative_y": 90
-            }
-          },
-          "hud_end": {
-            "config": {
-              "scale": 1.0,
-              "draw_border": true,
-              "draw_title": true,
-              "rounded_corners": true,
-              "background_opacity": 0.75,
-              "zealot_kills": true,
-              "protector_location": true
-            },
-            "position": {
-              "parent_anchor": {
-                "v": "BOTTOM",
-                "h": "LEFT"
-              },
-              "this_anchor": {
-                "v": "BOTTOM",
-                "h": "LEFT"
-              },
-              "relative_x": 9,
-              "relative_y": -139
-            }
-          }
-        }
-      },
-      "tab": {
-        "widgets": {}
-      },
-      "secondary_tab": {
-        "widgets": {}
-      }
-    },
-    "mining_2": {
+    "fishing_1": {
       "hud": {
         "widgets": {
           "hud_fishing": {
