@@ -108,7 +108,6 @@
       "3d1d4780-e3f1-4211-8cf8-754e7f0fd343",
       "8d5521db-4913-4bd8-8bf3-712ec7f9df2e",
       "e82911bb-2e4a-4558-a132-6c40314a9869",
-      "5551f2b9-e6c7-4cdd-b0f8-069f9f9130d5",
       "dc84b2b7-5e55-4ab6-8c19-31d46368f9fd",
       "0f685a42-a5f3-494a-822a-51d8b6a1b986",
       "8da511dd-fec5-404c-827c-0d0dbc1aede3",
@@ -169,8 +168,7 @@
     "customItemNames": {},
     "customDyeColors": {
       "020dc6f7-50cf-4413-96f0-05b673f77d30": -1,
-      "4b08b155-f4c4-41d4-8223-4a32b4323c13": -1,
-      "369e1b39-7e95-4d4d-8ce6-f2e573fdca09": -1
+      "4b08b155-f4c4-41d4-8223-4a32b4323c13": -1
     },
     "customArmorTrims": {
       "2a7015ba-4eb4-4bfb-bc11-67633f9efd7c": {
@@ -221,10 +219,6 @@
         "material": "minecraft:resin",
         "pattern": "minecraft:sentry"
       },
-      "369e1b39-7e95-4d4d-8ce6-f2e573fdca09": {
-        "material": "minecraft:quartz",
-        "pattern": "minecraft:silence"
-      },
       "9e0d7fbd-e8fc-4032-8ad3-211c450b289c": {
         "material": "minecraft:amethyst",
         "pattern": "minecraft:vex"
@@ -233,7 +227,8 @@
     "customAnimatedDyes": {},
     "customHelmetTextures": {
       "c183d1f4-29dc-4242-942a-cc186677b280": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U4Nzc0Y2FiYWVjYjRhMDVhYTFhYTE2MzVmZGYzNjA3MGVlYmRkMTkyODdkNGJlMGM2ZTI1NjBhM2ZjMDk4NWIifX19",
-      "2e7fc5e3-b3d1-49a4-ad67-4c0070de5e39": "ewogICJ0aW1lc3RhbXAiIDogMTc0OTU4MzIxNDc1NywKICAicHJvZmlsZUlkIiA6ICJiNzAwZDM2YjRkYmE0NDQzOTUzNjc4NDVlNWViZTA5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJleGVjdXRvcnkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg1NDg0NDk4NTM3ZjUxMGYxN2RhNjA1NThiMGNmZjUwZTY3MWE3ZDIzOWI4MTZiYWI2M2U4MjcwNjczNmVhOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+      "2e7fc5e3-b3d1-49a4-ad67-4c0070de5e39": "ewogICJ0aW1lc3RhbXAiIDogMTc0OTU4MzIxNDc1NywKICAicHJvZmlsZUlkIiA6ICJiNzAwZDM2YjRkYmE0NDQzOTUzNjc4NDVlNWViZTA5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJleGVjdXRvcnkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTg1NDg0NDk4NTM3ZjUxMGYxN2RhNjA1NThiMGNmZjUwZTY3MWE3ZDIzOWI4MTZiYWI2M2U4MjcwNjczNmVhOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
+      "62819a41-6475-4d19-9067-c5f4274229dd": "ewogICJ0aW1lc3RhbXAiIDogMTY3Njk2Njc2NDgwNywKICAicHJvZmlsZUlkIiA6ICI2ZTIyNjYxZmNlMTI0MGE0YWE4OTA0NDA0NTFiYjBiNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJncnZleWFyZCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lMDQwMTI0ZjIyYTg0Mjk2NmJlYjU1YzllNjk4ZmUzYTJjOGI3MTMxOTBjMjZlMDNkMzdmNDA3NGJkNTAzMDMxIgogICAgfQogIH0KfQ\u003d\u003d"
     },
     "customGlint": {},
     "customItemModel": {
@@ -241,7 +236,6 @@
     },
     "customArmorModel": {},
     "customAnimatedHelmetTextures": {
-      "62819a41-6475-4d19-9067-c5f4274229dd": "GLACIAL_DIVAN_BLACK_ICE",
       "58dbe475-2550-4f17-9f1e-07393da8cdd2": "WARDEN_SPARTAN_SNOW_SILVER"
     }
   },
@@ -346,6 +340,7 @@
       "enableTeleportOverlays": true,
       "showWhenInAir": false,
       "teleportOverlayColor": 2138445204,
+      "highlightType": "HIGHLIGHT",
       "enableWeirdTransmission": true,
       "enableInstantTransmission": true,
       "enableEtherTransmission": true,
@@ -360,7 +355,7 @@
       "enableEtherTransmission": false,
       "enableSinrecallTransmission": true,
       "enableWitherImpact": false,
-      "maximumAddedLag": 50
+      "maximumAddedLag": 0
     },
     "searchOverlay": {
       "enableBazaar": true,
@@ -374,18 +369,18 @@
       "commandAutocomplete": true,
       "bazaarHistory": [
         "Bachelor\u0027s Rose",
-        "Plasma",
-        "Inferno Fuel Block"
+        "Enchanted Gold Block",
+        "Refined Diamond"
       ],
       "auctionHistory": [
-        "horse",
-        "jerry",
-        "Crown of Avarice"
+        "god pot",
+        "Blazing Crimson Helmet Skin",
+        "racing he"
       ],
       "museumHistory": [
-        "crimson",
-        "dragon",
-        "Squash Armor"
+        "bone",
+        "bonem\\",
+        "halb"
       ]
     },
     "bazaarQuickQuantities": {
@@ -482,7 +477,8 @@
     "bazaar": {
       "enableBazaarHelper": true,
       "enableReorderHelper": true,
-      "enableOrderTracker": true
+      "enableOrderTracker": true,
+      "enableBazaarMax": true
     },
     "itemPrice": {
       "enableItemPriceLookup": true
@@ -797,7 +793,9 @@
       "highlightShellwise": true,
       "shellwiseGlowColor": -38881,
       "highlightCoralot": true,
-      "coralotGlowColor": -16776961
+      "coralotGlowColor": -16776961,
+      "highlightInvisibug": true,
+      "invisibugGlowColor": -16711681
     },
     "torrhusMobs": {
       "highlightHideonsun": true,
@@ -808,7 +806,9 @@
     "safari": {
       "silencePhantoms": true,
       "highlightSparklingCritters": false,
-      "sparklingCritterHighlightColor": -28672
+      "sparklingCritterHighlightColor": -28672,
+      "critterCapsuleHelper": false,
+      "critterCapsuleHelperColor": -16711936
     },
     "cavernBiome": {
       "highlightRockmiteMounds": true,
@@ -923,6 +923,7 @@
     "hideImplosion": "PASS",
     "hideSpiritSceptre": "PASS",
     "hideMoltenWave": "PASS",
+    "hideRareCrops": "PASS",
     "hideAds": "PASS",
     "hideTeleportPad": "PASS",
     "hideCombo": "PASS",
@@ -1230,6 +1231,10 @@
       },
       "Hoppity\u0027s Hunt": {
         "enabled": false,
+        "reminderTimes": []
+      },
+      "Mayor Jerry": {
+        "enabled": true,
         "reminderTimes": []
       }
     }

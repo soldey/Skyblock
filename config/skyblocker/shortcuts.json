@@ -5,8 +5,8 @@
     "/co": "/chat officer",
     "/d": "/warp dungeon_hub",
     "/cc": "/chat coop",
-    "/i": "/is",
     "/cg": "/chat guild",
+    "/i": "/is",
     "/ca": "/chat all",
     "/h": "/hub",
     "/s": "/skyblock",
@@ -15,7 +15,7 @@
   },
   "commandArgs": {
     "/v": "/visit",
-    "/pa": "/p accept",
-    "/m": "/msg"
+    "/m": "/msg",
+    "/pa": "/p accept"
   }
 }

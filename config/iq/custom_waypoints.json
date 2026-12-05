@@ -36,7 +36,7 @@
       "position": "Legacy single position in [x, y, z]. Still supported.",
       "positions": "Multiple highlight positions in [[x, y, z], ...]. Use this for clusters.",
       "color": "Waypoint color as hex string (#RRGGBB) or RGB array [r, g, b]. Example: #FF0000 (red), [0, 255, 0] (green).",
-      "colors": "Optional per-position colors. Order matches positions: positions[0] -> colors[0], positions[1] -> colors[1], etc. If shorter than positions, the last color is reused.",
+      "colors": "Optional per-position colors. Order matches positions: positions[0] -\u003e colors[0], positions[1] -\u003e colors[1], etc. If shorter than positions, the last color is reused.",
       "alpha": "Waypoint opacity. 0.0 (transparent) to 1.0 (opaque). Default: 0.8.",
       "renderStyle": "Render type: OUTLINE or SOLID. Default: OUTLINE.",
       "lineWidth": "Line thickness for OUTLINE style (0.5 - 4.0). Default: 2.0.",
@@ -44,7 +44,7 @@
       "box": "Advanced only. Use only with CUSTOM shape. Relative local box with min/max arrays. Example: {\"min\":[-0.5,0.5,-0.5],\"max\":[0.5,1.0,0.5]}.",
       "showInPhases": "Array of phases where this waypoint should appear. Example: [\"EATEN\", \"STUN\"].",
       "hideInPhases": "Array of phases where this waypoint should be hidden. Takes priority over showInPhases. Default: [].",
-      "maxRenderDistance": "Maximum distance to render waypoint (-1 = unlimited). Default: -1."
+      "maxRenderDistance": "Maximum distance to render waypoint (-1 \u003d unlimited). Default: -1."
     }
   },
   "categories": [
@@ -54,14 +54,22 @@
       "waypoints": [
         {
           "name": "Skip Spot",
-          "position": [-174.5, 31, -155.5],
+          "position": [
+            -174.5,
+            31,
+            -155.5
+          ],
           "color": "#00FFFF",
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 2.0,
           "shape": "FULL",
-          "showInPhases": ["DPS"],
-          "hideInPhases": [""],
+          "showInPhases": [
+            "DPS"
+          ],
+          "hideInPhases": [
+            ""
+          ],
           "maxRenderDistance": -1
         }
       ]
@@ -72,26 +80,71 @@
       "waypoints": [
         {
           "name": "DPS Agro (Close / Mid / Long)",
-          "positions": [[-88.5, 78, -78.5], [-84.5, 78, -85.5], [-82.5, 78, -92.5]],
+          "positions": [
+            [
+              -88.5,
+              78,
+              -78.5
+            ],
+            [
+              -84.5,
+              78,
+              -85.5
+            ],
+            [
+              -82.5,
+              78,
+              -92.5
+            ]
+          ],
           "color": "#00FFFF",
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 1.0,
           "shape": "FULL",
-          "showInPhases": ["EATEN"],
-          "hideInPhases": [""],
+          "showInPhases": [
+            "EATEN"
+          ],
+          "hideInPhases": [
+            ""
+          ],
           "maxRenderDistance": 100
         },
         {
           "name": "DPS Main (Top / Top / Bottom / Bottom)",
-          "positions": [[-110.5, 78, -71.5], [-110.5, 78, -72.5], [-113.5, 76, -68.5], [-113.5, 76, -69.5]],
+          "positions": [
+            [
+              -110.5,
+              78,
+              -71.5
+            ],
+            [
+              -110.5,
+              78,
+              -72.5
+            ],
+            [
+              -113.5,
+              76,
+              -68.5
+            ],
+            [
+              -113.5,
+              76,
+              -69.5
+            ]
+          ],
           "color": "#00FFFF",
           "alpha": 0.4,
           "renderStyle": "SOLID",
           "lineWidth": 1.0,
           "shape": "FULL",
-          "showInPhases": ["EATEN"],
-          "hideInPhases": [""],
+          "showInPhases": [
+            "EATEN"
+          ],
+          "hideInPhases": [
+            ""
+          ],
           "maxRenderDistance": 100
         }
       ]
@@ -103,34 +156,80 @@
         {
           "name": "X Aim (X Cannon / Coal Left / Coal Right / Square)",
           "positions": [
-            [-158, 76, -139.5],
-            [-154.5, 76.50, -147],
-            [-154.5, 76.52, -150.5],
-            [-169, 76, -115]
+            [
+              -158,
+              76,
+              -139.5
+            ],
+            [
+              -154.5,
+              76.50,
+              -147
+            ],
+            [
+              -154.5,
+              76.52,
+              -150.5
+            ],
+            [
+              -169,
+              76,
+              -115
+            ]
           ],
-          "colors": ["#FF5555", "#55FF55", "#5599FF", "#FFAA00"],
+          "colors": [
+            "#FF5555",
+            "#55FF55",
+            "#5599FF",
+            "#FFAA00"
+          ],
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "EDGE_TOP",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         },
         {
           "name": "X Block Highlights (X Cannon / Coal Left / Coal Right / Square)",
           "positions": [
-            [-129.5, 78, -114.5],
-            [-135.5, 78, -125.5],
-            [-135.5, 78, -130.5],
-            [-139.5, 78, -89.5]
+            [
+              -129.5,
+              78,
+              -114.5
+            ],
+            [
+              -135.5,
+              78,
+              -125.5
+            ],
+            [
+              -135.5,
+              78,
+              -130.5
+            ],
+            [
+              -139.5,
+              78,
+              -89.5
+            ]
           ],
-          "colors": ["#FF5555", "#55FF55", "#5599FF", "#FFAA00"],
+          "colors": [
+            "#FF5555",
+            "#55FF55",
+            "#5599FF",
+            "#FFAA00"
+          ],
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "FULL",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         }
@@ -142,25 +241,43 @@
       "waypoints": [
         {
           "name": "Square Safe Spot",
-          "positions": [[-141.5, 77, -86.5],[]],
+          "positions": [
+            [
+              -141.5,
+              77,
+              -86.5
+            ],
+            []
+          ],
           "color": "#00FFFF",
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "FULL",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         },
         {
           "name": "X Cannon Safe Spot",
-          "positions": [[-135.25, 77.5, -128],[]],
+          "positions": [
+            [
+              -135.25,
+              77.5,
+              -128
+            ],
+            []
+          ],
           "color": "#FFFF55",
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "CENTER_PLATE",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         }
@@ -173,32 +290,68 @@
         {
           "name": "Equals Aim (Square / Shop Left / Shop Right)",
           "positions": [
-            [-101.5, 75, -77],
-            [-47, 75, -115.5],
-            [-34, 75, -123.5]
+            [
+              -101.5,
+              75,
+              -77
+            ],
+            [
+              -47,
+              75,
+              -115.5
+            ],
+            [
+              -34,
+              75,
+              -123.5
+            ]
           ],
-          "colors": ["#AA55FF", "#FFAA00", "#FF55AA"],
+          "colors": [
+            "#AA55FF",
+            "#FFAA00",
+            "#FF55AA"
+          ],
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "EDGE_TOP",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         },
         {
           "name": "Equals Block Highlights (Square / Shop Left / Shop Right)",
           "positions": [
-            [-139.5, 78, -90.5],
-            [-87.5, 78, -127.5],
-            [-74.5, 78, -135.5]
+            [
+              -139.5,
+              78,
+              -90.5
+            ],
+            [
+              -87.5,
+              78,
+              -127.5
+            ],
+            [
+              -74.5,
+              78,
+              -135.5
+            ]
           ],
-          "colors": ["#AA55FF", "#FFAA00", "#FF55AA"],
+          "colors": [
+            "#AA55FF",
+            "#FFAA00",
+            "#FF55AA"
+          ],
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "FULL",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         }
@@ -211,38 +364,104 @@
         {
           "name": "Tri Aim (Square / X Cannon / Coal Left / Coal Right / Shop Left / Shop Right)",
           "positions": [
-            [-113, 76, -107],
-            [-103.5, 76, -130.5],
-            [-103.5, 76.2, -140.3],
-            [-103.5, 76.3, -143],
-            [-62, 76, -143.5],
-            [-50, 76.1, -149.5]
+            [
+              -113,
+              76,
+              -107
+            ],
+            [
+              -103.5,
+              76,
+              -130.5
+            ],
+            [
+              -103.5,
+              76.2,
+              -140.3
+            ],
+            [
+              -103.5,
+              76.3,
+              -143
+            ],
+            [
+              -62,
+              76,
+              -143.5
+            ],
+            [
+              -50,
+              76.1,
+              -149.5
+            ]
           ],
-          "colors": ["#FF5555", "#55FF55", "#FFFF55", "#FFAA00", "#AA55FF", "#FF55AA"],
+          "colors": [
+            "#FF5555",
+            "#55FF55",
+            "#FFFF55",
+            "#FFAA00",
+            "#AA55FF",
+            "#FF55AA"
+          ],
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "EDGE_TOP",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
-         "maxRenderDistance": -1
+          "maxRenderDistance": -1
         },
         {
           "name": "Tri Block Highlights (Square / X Cannon / Coal Left / Coal Right / Shop Left / Shop Right)",
           "positions": [
-            [-139.5, 78, -90.5],
-            [-129.5, 78, -114.5],
-            [-135.5, 78, -125.5],
-            [-135.5, 78, -130.5],
-            [-87.5, 78, -127.5],
-            [-74.5, 78, -135.5]
+            [
+              -139.5,
+              78,
+              -90.5
+            ],
+            [
+              -129.5,
+              78,
+              -114.5
+            ],
+            [
+              -135.5,
+              78,
+              -125.5
+            ],
+            [
+              -135.5,
+              78,
+              -130.5
+            ],
+            [
+              -87.5,
+              78,
+              -127.5
+            ],
+            [
+              -74.5,
+              78,
+              -135.5
+            ]
           ],
-          "colors": ["#FF5555", "#55FF55", "#FFFF55", "#FFAA00", "#AA55FF", "#FF55AA"],
+          "colors": [
+            "#FF5555",
+            "#55FF55",
+            "#FFFF55",
+            "#FFAA00",
+            "#AA55FF",
+            "#FF55AA"
+          ],
           "alpha": 0.8,
           "renderStyle": "OUTLINE",
           "lineWidth": 0.5,
           "shape": "FULL",
-          "showInPhases": ["SUPPLIES"],
+          "showInPhases": [
+            "SUPPLIES"
+          ],
           "hideInPhases": [],
           "maxRenderDistance": -1
         }

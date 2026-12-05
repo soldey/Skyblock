@@ -6,48 +6,57 @@
     "textColor": -10706753,
     "background": 1073741824,
     "scale": 1.0,
-    "slugfishTimer": 0
+    "slugfishTimer": 0,
+    "gridPrecision": 5
   },
   "seaCreaturesElement": {
     "shadow": true,
     "zero": false,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "tpsElement": {
     "shadow": true,
     "average": false,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "lagMeterElement": {
     "shadow": true,
     "min": 500,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "powerElement": {
     "shadow": true,
     "dungeon": true,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "dayElement": {
     "shadow": true,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "pingElement": {
     "shadow": true,
     "average": false,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "delay": 20,
+    "averageSize": 30,
+    "gridPrecision": 5
   },
   "autoSprint": {
     "waterCheck": false,
@@ -232,16 +241,18 @@
           "enabled": true,
           "allowInGui": false,
           "modifier": "Any",
-          "islandFilter": ""
+          "classFilterList": [],
+          "islandFilterList": []
         },
         {
           "name": "pearl from bags",
-          "key": 269,
+          "key": 330,
           "command": "/nf getPearls",
           "enabled": true,
           "allowInGui": false,
           "modifier": "Any",
-          "islandFilter": ""
+          "classFilterList": [],
+          "islandFilterList": []
         },
         {
           "name": "trades",
@@ -250,7 +261,8 @@
           "enabled": true,
           "allowInGui": false,
           "modifier": "Any",
-          "islandFilter": ""
+          "classFilterList": [],
+          "islandFilterList": []
         },
         {
           "name": "wardrobe",
@@ -259,7 +271,8 @@
           "enabled": true,
           "allowInGui": false,
           "modifier": "Any",
-          "islandFilter": ""
+          "classFilterList": [],
+          "islandFilterList": []
         },
         {
           "name": "equipment",
@@ -268,7 +281,8 @@
           "enabled": true,
           "allowInGui": false,
           "modifier": "Any",
-          "islandFilter": ""
+          "classFilterList": [],
+          "islandFilterList": []
         },
         {
           "name": "tux loadout",
@@ -277,7 +291,28 @@
           "enabled": false,
           "allowInGui": false,
           "modifier": "Any",
-          "islandFilter": ""
+          "classFilterList": [],
+          "islandFilterList": []
+        },
+        {
+          "name": "sacks",
+          "key": 61,
+          "command": "/sacks",
+          "enabled": true,
+          "allowInGui": false,
+          "modifier": "Any",
+          "classFilterList": [],
+          "islandFilterList": []
+        },
+        {
+          "name": "r loadout",
+          "key": 82,
+          "command": "/ld",
+          "enabled": true,
+          "allowInGui": false,
+          "modifier": "Any",
+          "classFilterList": [],
+          "islandFilterList": []
         }
       ]
     },
@@ -616,7 +651,7 @@
     "enabled": false
   },
   "shopCleaner": {
-    "enabled": true
+    "enabled": false
   },
   "kuudraChestValue": {
     "petBonus": 0,
@@ -632,7 +667,8 @@
     "hideIfNone": false,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "shardTracker": {
     "load": false,
@@ -650,7 +686,8 @@
     "average": false,
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "oldSafewalk": {
     "skyblockCheck": false,
@@ -757,16 +794,19 @@
   },
   "armorElement": {
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "inventoryElement": {
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "bossHealthElement": {
     "textColor": -10706753,
     "background": 1073741824,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "tickTimerElement": {
     "textColor": -10706753,
@@ -893,58 +933,75 @@
     "enabled": false
   },
   "quiverElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "pickaxeAbilityTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "queueCooldownTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "slayerHealthElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "slayerTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "dungeonMapElement": {
     "selfMarkerScale": 7.0,
     "playerMarkerScale": 1.5,
     "playerNameScale": 0.8,
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "dungeonScoreElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "spiritMaskTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "phoenixPetTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "bonzoMaskTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "spiritBearTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "terracottaGyroTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "padTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "terminalStartTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "goldorTickTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "freshToolsTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "skillTrackerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "skillTracker": {
     "enabled": false
@@ -969,7 +1026,8 @@
     "enabled": false
   },
   "blockList": {
-    "enabled": false
+    "enabled": false,
+    "kickMsg": "/pc Kicked {name} for: Player blocked with reason \"{reason}\""
   },
   "anvilHelper": {
     "enabled": false
@@ -1014,13 +1072,16 @@
     "enabled": true
   },
   "clockElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "fishingBagElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "beaconPowerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
   },
   "loadoutKeybinds": {
     "enabled": false
@@ -1074,6 +1135,23 @@
     "enabled": false
   },
   "kickCooldownTimerElement": {
-    "scale": 1.0
+    "scale": 1.0,
+    "gridPrecision": 5
+  },
+  "petDisplayElement": {
+    "scale": 1.0,
+    "gridPrecision": 5
+  },
+  "customTitleContainer": {
+    "scale": 1.0,
+    "gridPrecision": 5
+  },
+  "legionElement": {
+    "scale": 1.0,
+    "gridPrecision": 5
+  },
+  "bobbinTimeElement": {
+    "scale": 1.0,
+    "gridPrecision": 5
   }
 }

@@ -40,7 +40,7 @@
       "value": true
     },
     "FULL_INVENTORY_WARNING": {
-      "value": true,
+      "value": false,
       "anchorPoint": "BOTTOM_MIDDLE",
       "color": -43691,
       "settings": {
@@ -824,7 +824,7 @@
       "value": true
     },
     "BAL_BOSS_ALERT": {
-      "value": true
+      "value": false
     },
     "BACKPACK_OPENING_SOUND": {
       "value": true

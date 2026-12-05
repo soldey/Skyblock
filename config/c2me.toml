@@ -6,7 +6,7 @@ version = 3
 #        min(
 #            if( is_smt_probably_enabled,
 #                cores,
-#                cores - 1
+#                max((cores * 0.75) - 1, cores - 4)
 #            )  - if(is_client, 1, 0),
 #            ( ( mem_gb - (if(is_client, 1.0, 0.5)) ) * 3.0 )
 #        )
@@ -18,10 +18,10 @@ version = 3
 # 
 defaultGlobalExecutorParallelismExpression = "default"
 # ================================================================
-# (Default: 12) Configures the parallelism of global executor
+# (Default: 7) Configures the parallelism of global executor
 globalExecutorParallelism = "default"
 # ================================================================
-# (Default: LOW) Sets the thread priority preset for worker threads
+# (Default: LOWER) Sets the thread priority preset for worker threads
 # 
 # Available presets:
 # - UNSET: do not touch any thread priority settings, restores legacy behavior
@@ -31,26 +31,44 @@ globalExecutorParallelism = "default"
 #   MacOS: priority=30
 #   FreeBSD: priority=12
 # - LOW:
-#   Linux: SCHED_BATCH, nice=3
-#   Windows: Below Normal priority, enable power throttling
+#   Linux: SCHED_BATCH, nice=2
+#   Windows: Lowest priority
 #   MacOS: priority=28
 #   FreeBSD: priority=6
 # - LOWER
-#   Linux: SCHED_BATCH, nice=8
-#   Windows: Lowest priority, enable power throttling
+#   Linux: SCHED_BATCH, nice=5, prefers efficiency cores if available
+#   Windows: Lowest priority
 #   MacOS: priority=23
 #   FreeBSD: priority=3
 # - LOWEST
-#   Linux: SCHED_BATCH, nice=16
-#   Windows: Idle priority, enable power throttling
+#   Linux: SCHED_BATCH, nice=12, prefers efficiency cores if available
+#   Windows: Idle priority
 #   MacOS: priority=15
 #   FreeBSD: priority=0
 # 
-# Defaults to LOW on clients and BELOW_NORMAL for dedicated servers
+# "prefer efficiency cores" on Linux requires Linux 5.3+ on x86, x86_64, arm, arm64
+# "enable power throttling" on Windows requires Windows 8 or newer, ideally Windows 11 or newer
+# 
+# Defaults to LOWER on clients and BELOW_NORMAL for dedicated servers
 # 
 # Please preserve quotes so the config don't break
 # 
 threadPoolPriorityPreset = "default"
+# ================================================================
+# (Default: true) Whether to attempt to apply boosting for the render thread on the client
+# 
+# Currently works on:
+# - Linux 5.3+ on x86, x86_64, arm, arm64
+# - Windows 8 or newer
+# 
+applyBoostingForRenderThread = "default"
+# ================================================================
+# (Default: true) Whether to run select client tasks on our executor
+# This currently includes client chunk build tasks
+# 
+# This may help reduce overutilization issues on client
+# 
+runSelectClientTasksOnExecutor = "default"
 
 [fixes]
 	# ================================================================
@@ -94,7 +112,7 @@ threadPoolPriorityPreset = "default"
 
 [noTickViewDistance]
 	# ================================================================
-	# (Default: 36) No-tick view distance max concurrent chunk loads 
+	# (Default: 21) No-tick view distance max concurrent chunk loads 
 	#  Lower this for a better latency and higher this for a faster loading
 	maxConcurrentChunkLoads = "default"
 	# ================================================================
@@ -127,7 +145,7 @@ threadPoolPriorityPreset = "default"
 	# (may cause incompatibility with other mods)
 	# 
 	# Set to false for the following reasons: 
-	# Incompatible with architectury@20.1.16 (*) (defined in c2me) 
+	# Incompatible with architectury@22.1.7 (*) (defined in c2me) 
 	gcFreeChunkSerializer = "default"
 	# ================================================================
 	# (Default: true) Whether to use the optimized implementation of IO system
@@ -149,31 +167,9 @@ threadPoolPriorityPreset = "default"
 	# (may cause incompatibility with other mods)
 	optimizeAquifer = "default"
 	# ================================================================
-	# (Default: true) Whether to use density function compiler to accelerate world generation
+	# (Default: true) Whether to enable interpolated density function optimizations to accelerate world generation
 	# 
-	# Density function: https://minecraft.wiki/w/Density_function
-	# 
-	# This functionality compiles density functions from world generation
-	# datapacks (including vanilla generation) to JVM bytecode to increase
-	# performance by allowing JVM JIT to better optimize the code
-	# 
-	# Currently, all functions provided by vanilla are implemented.
-	# Chunk upgrades from pre-1.18 versions are not implemented and will
-	# fall back to the unoptimized version of density functions.
-	# 
-	useDensityFunctionCompiler = "default"
-	# ================================================================
-	# (Default: true) Enables the built-in integrations with other worldgen mods in density function compiler.
-	# 
-	# Depends on vanillaWorldGenOptimizations.useDensityFunctionCompiler
-	# 
-	enableBuiltinDFCIntegrations = "default"
-	# ================================================================
-	# (Default: true) Whether to enable End Biome Cache to accelerate The End worldgen 
-	# This is no longer included in lithium-fabric 
-	# (may cause incompatibility with other mods)
-	# 
-	useEndBiomeCache = "default"
+	optimizeInterpolation = "default"
 
 	[vanillaWorldGenOptimizations.nativeAcceleration]
 		# ================================================================
@@ -283,6 +279,13 @@ threadPoolPriorityPreset = "default"
 	# This should not affect other worldgen behavior and game mechanics in general
 	# 
 	suppressGhostMushrooms = "default"
+	# ================================================================
+	# (Default: false) Whether to attempt to propagate chunk system errors as crashes
+	# 
+	# Not all errors can be detected and not all detected errors can be propagated,
+	# but this should cover most of them.
+	# 
+	crashEagerlyOnError = "default"
 	# ================================================================
 	# (Default: true) Whether to allow POIs (Point of Interest) to be unloaded
 	# Unloaded POIs are reloaded on-demand or when the corresponding chunks are loaded again,

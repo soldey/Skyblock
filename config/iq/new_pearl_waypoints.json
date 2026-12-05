@@ -373,6 +373,25 @@
           "size": 0.2176,
           "alert": true,
           "color": "#00000000"
+        },
+        {
+          "label": "slash-square",
+          "target": [
+            -141.0,
+            77.0,
+            -87.0
+          ],
+          "aimTarget": [
+            -141.0,
+            77.0,
+            -87.0
+          ],
+          "trajectoryType": "FLAT",
+          "projectionDistance": 13.0,
+          "landingOffsetTicks": 0.0,
+          "size": 0.224,
+          "alert": true,
+          "color": "#00FFFF"
         }
       ]
     },
@@ -566,5 +585,7 @@
         }
       ]
     }
-  ]
+  ],
+  "customSubcategories": [],
+  "hiddenSubcategories": []
 }

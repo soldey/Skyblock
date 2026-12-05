@@ -1,0 +1,165 @@
+[
+  {
+    "type": "HP_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "HP_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "MP_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "MP_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "XP_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "XP_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "VITALITY_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "VITALITY_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "DRILL_FUEL_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "DRILL_FUEL_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "AIR_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "AIR_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "PRESSURE_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "PRESSURE_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "EXTRA_INFO",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "BOTTOM_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0,
+    "subComponents": [
+      {
+        "index": 0,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      },
+      {
+        "index": 1,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      },
+      {
+        "index": 2,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      },
+      {
+        "index": 3,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      },
+      {
+        "index": 4,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      },
+      {
+        "index": 5,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      },
+      {
+        "index": 6,
+        "deltaX": 0.0,
+        "deltaY": 0.0
+      }
+    ]
+  },
+  {
+    "type": "ITEM_HOT_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "TOOL_TIP_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "SKILL_BAR",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "SKILL_TEXT",
+    "deltaX": 0.0,
+    "deltaY": 0.0,
+    "scale": 1.0
+  },
+  {
+    "type": "WARNING_ICONS",
+    "deltaX": -5.25,
+    "deltaY": 56.4375,
+    "scale": 1.0
+  }
+]

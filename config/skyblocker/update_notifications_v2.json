@@ -3,7 +3,7 @@
     "": {
       "enabled": true,
       "channel": "alpha",
-      "newestVersionUsed": "6.10.4+26.1.2"
+      "newestVersionUsed": "6.12.0-beta.1+26.3"
     }
   }
 }

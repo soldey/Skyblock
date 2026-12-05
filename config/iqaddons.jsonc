@@ -21,12 +21,12 @@
     "partyCommandPersonalBest": true
   },
   "loadoutsKeybinds": false,
-  "preventClosingLoadoutMenu": true,
+  "preventClosingLoadoutMenu": false,
   "loadoutsSound": true,
-  "wardrobeKeybinds": true,
-  "wardrobeSound": true,
+  "wardrobeKeybinds": false,
+  "wardrobeSound": false,
   "arrowTracker": false,
-  "arrowTrackerNotifications": false,
+  "arrowTrackerNotifications": true,
   "arrowTrackerVisibility": "ALWAYS",
   "waypointConfig": {
     "renderWaypoints": true,
@@ -50,15 +50,15 @@
       "pace": "DARK_AQUA"
     },
     "customSplitsBenchmarks": {
-      "supplies": 22.5,
-      "build": 12.5,
+      "supplies": 22.3961341381073,
+      "build": 13.17313939332962,
       "eaten": 4.4,
       "stun": 0.0,
       "dps": 3.5,
       "skip": 4.6,
-      "boss": 2.0
+      "boss": 2.176491916179657
     },
-    "kuudraProfitTracker": false,
+    "kuudraProfitTracker": true,
     "profitTrackerColorConfig": {
       "titleColor": "AQUA",
       "profitLabelColor": "WHITE",
@@ -71,13 +71,13 @@
       "trackingLabelColor": "WHITE"
     },
     "profitTrackerConfig": {
-      "sessionResetMinutes": 20,
+      "sessionResetMinutes": 15,
       "profitTrackerVisibility": "KUUDRA_AREAS",
       "bazaarPricingMode": "SELL_ORDER",
-      "crimsonIsleFaction": "MAGE",
+      "crimsonIsleFaction": "BARBARIAN",
       "armorValueType": "SALVAGE",
       "kuudraPetBonus": 20,
-      "attributeBonus": 0.0,
+      "attributeBonus": 15.6,
       "hideWidgetDuringRunPhase": true
     },
     "chestCounterTracker": false,
@@ -85,38 +85,38 @@
       "chestCounterVisibility": "KUUDRA_AREAS",
       "chestCounterPartyAnnouncements": true
     },
-    "chestValueWidget": false,
-    "croesusHelper": false,
+    "chestValueWidget": true,
+    "croesusHelper": true,
     "autoRequeue": false,
     "autoRequeueConfig": {
       "requeueDelay": 20,
       "autoStopAutoRequeue": false,
-      "autoStopAutoRequeueOverallSeconds": 50.49
+      "autoStopAutoRequeueOverallSeconds": 51.0
     },
     "kuudraNotifications": {
-      "kuudraNotificationsSound": false,
+      "kuudraNotificationsSound": true,
       "kuudraNotificationBuildStarted": false,
       "kuudraNotificationIchorUsed": false,
-      "kuudraNotificationNoPre": false,
-      "kuudraNotificationSosReminder": false,
+      "kuudraNotificationNoPre": true,
+      "kuudraNotificationSosReminder": true,
       "kuudraPhaseAlert": false,
       "kuudraNotificationBuildDone": false,
-      "kuudraNotificationSuppliesDone": false,
-      "kuudraNotificationCannonball": false,
-      "supplyPickingAlert": false,
-      "supplyDroppedTitle": false,
-      "placedSupplyTitle": false,
-      "supplyPickedUpTitle": false
+      "kuudraNotificationSuppliesDone": true,
+      "kuudraNotificationCannonball": true,
+      "supplyPickingAlert": true,
+      "supplyDroppedTitle": true,
+      "placedSupplyTitle": true,
+      "supplyPickedUpTitle": true
     },
     "abilityAnnounce": {
-      "abilityAnnounceSpiritSpark": false,
-      "abilityAnnounceHollowedRush": false,
+      "abilityAnnounceSpiritSpark": true,
+      "abilityAnnounceHollowedRush": true,
       "abilityAnnounceRagingWind": false,
-      "abilityAnnounceIchorPool": false,
-      "abilityAnnounceManaDrain": false
+      "abilityAnnounceIchorPool": true,
+      "abilityAnnounceManaDrain": true
     },
-    "personalBestTracker": false,
-    "phaseSplitsPBTracker": false,
+    "personalBestTracker": true,
+    "phaseSplitsPBTracker": true,
     "hideUselessArmorStands": true,
     "hideUselessArmorStandsConfig": {
       "build": true,
@@ -135,17 +135,17 @@
       "supplyTimerCountdown": true,
       "supplyTimerCountdownWidget": false
     },
-    "supplyProgressDisplay": false,
+    "supplyProgressDisplay": true,
     "pearlWaypoints": false,
     "pearlWaypointsConfig": {
       "pearlWaypointColor": 1845559295,
-      "pearlWaypointSize": -3,
-      "pearlWaypointsScale": 0.08,
-      "pearlWaypointPingMs": 100,
+      "pearlWaypointSize": -2,
+      "pearlWaypointsScale": 0.053060427,
+      "pearlWaypointPingMs": 130,
       "pearlWaypointTalismanTier": "TIER_3",
-      "pearlWaypointTimes": "TIMER_SECONDS",
+      "pearlWaypointTimes": "TIMER_TICKS",
       "pearlWaypointTextPosition": "BELOW",
-      "pearlWaypointRenderStyle": "SQUARE",
+      "pearlWaypointRenderStyle": "FULL_BLOCK",
       "pearlWaypointBlockOutlines": true,
       "pearlThrowAlert": true,
       "pearlWaypointAreaDebug": false,
@@ -167,7 +167,7 @@
     "supplyWaypoints": true,
     "supplyWaypointsConfig": {
       "supplyWaypointColor": 671154175,
-      "supplyWaypointBoxSize": 1.0,
+      "supplyWaypointBoxSize": 1.2,
       "supplyHitBox": true,
       "supplyInteractionBoxColor": 1510014975,
       "supplyInteractionBoxRange": true,
@@ -177,11 +177,11 @@
       "supplyPullCircleBobberRange": true,
       "supplyPullCircleActiveColor": -1772748971
     },
-    "etherwarpWaypoints": true,
+    "etherwarpWaypoints": false,
     "etherwarpWaypointsConfig": {
       "etherwarpWaypointRenderStyle": "TOP",
       "etherwarpWaypointColor": -1275002881,
-      "etherwarpWaypointText": true,
+      "etherwarpWaypointText": false,
       "etherwarpWaypointTextPosition": "BELOW",
       "etherwarpWaypointTextScale": 0.06083702,
       "etherwarpWaypointTextColor": -16711681,
@@ -201,19 +201,19 @@
       "placeAreaHitboxColor": -1269432491,
       "placeAreaHitboxActiveColor": -587215531
     },
-    "supplyPlacementEfficiency": false,
+    "supplyPlacementEfficiency": true,
     "supplyRecoverMessage": false,
     "noPreAlert": false,
-    "secondSupplyAlert": false,
-    "supplyGiantHitboxAlert": false,
+    "secondSupplyAlert": true,
+    "supplyGiantHitboxAlert": true,
     "supplyGiantHitboxStyle": "BOTH"
   },
   "Phase 2 - Build": {
     "freshTimers": false,
     "freshTimesTitleColor": "AQUA",
-    "buildProgressOverlay": false,
+    "buildProgressOverlay": true,
     "simpleBuildProgressOverlay": true,
-    "buildStartCountdownOverlay": false,
+    "buildStartCountdownOverlay": true,
     "fireVeilOverlay": true,
     "fireVeilOverlayConfig": {
       "render": "CIRCLE",
@@ -222,7 +222,7 @@
       "abilityCountdown": true,
       "soundWhenRecast": true
     },
-    "freshCountdown": false,
+    "freshCountdown": true,
     "buildHelper": true,
     "buildWaypointsOpacity": 0.3,
     "hideDefaultBuildPileText": false,
@@ -231,16 +231,16 @@
       "sneakPunch": true,
       "supplyPile": false
     },
-    "teamHighlight": false,
+    "teamHighlight": true,
     "teamHighlightColor": -784092387,
-    "freshHighlightIndependent": false,
+    "freshHighlightIndependent": true,
     "freshHighlightColor": -16713985,
     "elleHighlightConfig": {
       "elleHighlight": true,
       "elleHighlightColor": -1409330349,
       "elleHighlightStyle": "OUTLINE"
     },
-    "freshMessage": false,
+    "freshMessage": true,
     "cleanBallistaBuildSounds": false,
     "replaceBallistaBuildSound": false
   },
@@ -251,7 +251,7 @@
       "startMode": "COUNTDOWN_START",
       "hideDefaultCountdown": false
     },
-    "kuudraHealthDisplay": false,
+    "kuudraHealthDisplay": true,
     "kuudraHealthWidgetConfig": {
       "renderHealthOnly": true,
       "highPercentageColor": -11141291,
@@ -263,24 +263,24 @@
       "kuudraHitboxColor": -402718206,
       "kuudraHitboxStyle": "OUTLINE"
     },
-    "kuudraHealth": false,
+    "kuudraHealth": true,
     "kuudraHealthColorConfig": {
       "high": -11141291,
       "mid": -171,
       "low": -22016,
       "critical": -43691
     },
-    "stunWaypoints": false,
+    "stunWaypoints": true,
     "stunWaypointColor": -939461121,
-    "stunWaypointStyle": "OUTLINE",
-    "stunWaypointBlock": "LEFT_POD",
+    "stunWaypointStyle": "BOTH",
+    "stunWaypointBlock": "RIGHT_POD",
     "dpsWaypoint": true,
     "dpsWaypointConfig": {
       "dpsWaypointColor": -939458561,
       "dpsWaypointShowText": false,
       "dpsWaypointTextSize": 0.05
     },
-    "skipWaypoint": true,
+    "skipWaypoint": false,
     "skipWaypointConfig": {
       "skipWaypointColor": -939458561,
       "skipWaypointShowText": false,
@@ -292,14 +292,14 @@
     "blockPickobulus": true
   },
   "Phase 4 - Boss Fight": {
-    "rendDamageAlert": false,
+    "rendDamageAlert": true,
     "kuudraDirectionAlert": true,
     "iceSprayAlert": true,
     "backboneAlert": true,
     "backboneAlertSound": true,
-    "backboneAdvanceTicks": 0,
-    "dangerZoneAlert": false,
-    "ichorPoolArea": false,
+    "backboneAdvanceTicks": 2,
+    "dangerZoneAlert": true,
+    "ichorPoolArea": true,
     "kuudraDistanceDisplay": false,
     "kuudraDistanceConfig": {
       "throwBoneAlert": true,
