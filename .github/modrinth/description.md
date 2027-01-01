@@ -6,6 +6,7 @@ The big SkyBlock mods are all here and already configured. On top of that comes 
 
 ## SkyBlock
 
+- **[SkyHanni](https://modrinth.com/mod/skyhanni)** — best known for the Garden: crop milestones with ETA, visitor shopping lists with prices, money per hour. Also covers Diana, Slayer, Fishing, Mining, Bingo and the Rift, plus a damage indicator and lots of chat cleanup.
 - **[Skyblocker](https://modrinth.com/mod/skyblocker-liap)** — Dungeons first: secret waypoints, a minimap and score, every puzzle solver, terminal helpers, Croesus profit and a nicer Party Finder. Also Kuudra waypoints, Crimson Isle and Foraging helpers, and item and armor customisation.
 - **[Odin](https://modrinth.com/mod/odin)** — end-game Dungeons and Kuudra: puzzle solvers, key and Livid highlights, a custom Spirit Leap menu, terminal timers and a terminal simulator for Floor 7.
 - **[IQ Addons](https://modrinth.com/mod/iq-addons)** — made for Kuudra: pearl, supply and pile waypoints, etherwarp routes, crate priority and supply timers.

@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 13,
-  "buildTimestamp": 1796439911918,
-  "itemCount": 9010,
-  "etag": "\"3e856d74b31ac4058cae50ab6ed238a3e097d821296da247951b6080d9157129\"",
-  "commitHash": "5544ea3381924979",
+  "schemaVersion": 15,
+  "buildTimestamp": 1798779988768,
+  "itemCount": 9370,
+  "etag": "\"a0cd2d2322ac5989ab4588a16ceb6390bf6c96036655ec6049849a5962eecb94\"",
+  "commitHash": "ff633b9f253e6684",
   "sourceUrl": "https://codeload.github.com/NotEnoughUpdates/NotEnoughUpdates-REPO/zip/refs/heads/master"
 }
